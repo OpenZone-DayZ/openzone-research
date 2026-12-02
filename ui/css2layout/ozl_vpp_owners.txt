@@ -1,10 +1,10 @@
-owners: ResearchOwners.dc.html -> OpenZone_Research_VPP/gui/layouts/ozl_vpp_owners.layout
+owners: ResearchOwners.dc.html -> OpenZone_Research/gui/layouts/ozl_vpp_owners.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 117; 1 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_owners.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_ow_row.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_owners.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_ow_row.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   BtnRzOwAdd  ButtonWidget (parts: BtnRzOwAddEdge, BtnRzOwAddBg)

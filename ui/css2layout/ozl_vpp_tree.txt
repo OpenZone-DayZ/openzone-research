@@ -1,13 +1,13 @@
-tree: ResearchTree.dc.html -> OpenZone_Research_VPP/gui/layouts/ozl_vpp_tree.layout
+tree: ResearchTree.dc.html -> OpenZone_Research/gui/layouts/ozl_vpp_tree.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 182; 1 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_tree.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_tr_owner_row.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_tr_branch_row.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_tree_plus.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_cost_chip.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_tree.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_tr_owner_row.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_tr_branch_row.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_tree_plus.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_cost_chip.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   RzTrTitle  TextWidget (filled by script)

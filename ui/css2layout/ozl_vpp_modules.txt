@@ -1,11 +1,11 @@
-modules: ResearchModules.dc.html -> OpenZone_Research_VPP/gui/layouts/ozl_vpp_modules.layout
+modules: ResearchModules.dc.html -> OpenZone_Research/gui/layouts/ozl_vpp_modules.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 84; 0 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_modules.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_mo_group.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_mo_row.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_modules.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_mo_group.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_mo_row.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   BtnRzMoAdd  ButtonWidget (parts: BtnRzMoAddEdge, BtnRzMoAddBg)

@@ -11,10 +11,12 @@
 name = "openzone-research"
 
 [build]
-# Order matters: the pane requires the base mod, packing it first is pointless.
+# The research pages of the OpenZone window in VPP live in OpenZone_Research itself
+# (scripts/5_Mission/VPP) and compile only where VPP is loaded (#ifdef AVPPAdminTools);
+# until 2026-12-02 they were the pbo OpenZone_Research_VPP.
 # OpenZone_Research_Bridge -- server only: the `oz_research` verb for the MCP
 #                             bridge (world_exec). Requires @DZMCP_Bridge.
-mods = ["OpenZone_Research", "OpenZone_Research_VPP", "OpenZone_Research_Bridge"]
+mods = ["OpenZone_Research", "OpenZone_Research_Bridge"]
 # The layout generator reads the series' design tokens from the core
 # repository first, then the seven tree windows' own files, layered in this
 # order (descriptions stay here, ui/<Mod>/). Every name in a skin's file starts

@@ -1,12 +1,12 @@
-overview: ResearchOverview.dc.html -> OpenZone_Research_VPP/gui/layouts/ozl_vpp_overview.layout
+overview: ResearchOverview.dc.html -> OpenZone_Research/gui/layouts/ozl_vpp_overview.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 128; 13 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_overview.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_ov_fac_row.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_pool_chip.layout
-  OpenZone_Research_VPP/gui/layouts/ozl_vpp_ov_static_row.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_overview.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_ov_fac_row.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_pool_chip.layout
+  OpenZone_Research/gui/layouts/ozl_vpp_ov_static_row.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   BtnRzOvRefresh  ButtonWidget (parts: BtnRzOvRefreshEdge, BtnRzOvRefreshBg)

@@ -113,7 +113,8 @@ running projects. `OZ_Research_Statics_State.json` remembers which statics were 
 
 Editing: the seven configs are registered with the core's editor, so they are edited in
 the OpenZone admin window (VPPAdminTools) with validation and a backup on every write. The
-research module of that window (the `_VPP` glue mod) has eight pages in the window's rail:
+research module of that window (part of `OpenZone_Research` itself since 2026-12-02, before
+that the `_VPP` glue mod) has eight pages in the window's rail:
 Overview (the factions with their pools; resets, grants, completions and reloads), Tree,
 Chains, Point types, Owners, Modules, Statics and Settings -- one draft of the seven files
 with its problems, undo, redo, discard and apply. Settings asks the core who gives the
@@ -157,15 +158,15 @@ Measurements: `docs/measurements/2026-09-20/bridge.md`. Design:
 - [OpenZone Core](https://steamcommunity.com/sharedfiles/filedetails/?id=3798432022)
 - Factions come from [OpenZone Factions](https://steamcommunity.com/sharedfiles/filedetails/?id=3798436325);
   without it every player belongs to the default owner from the settings.
-- The research pages (`OpenZone_Research_VPP`) also need OpenZone Core VPP and
-  VPPAdminTools.
+- VPP Admin Tools is optional: with it loaded, the research pages appear in the
+  OpenZone window of VPP; without it, that code is not compiled at all (until
+  2026-12-02 the pages were the separate pbo `OpenZone_Research_VPP`).
 
 ## Repository
 
 | directory | what |
 |---|---|
-| `OpenZone_Research/` | the mod: configs, items, stations, the terminal, the tree, the service, the models |
-| `OpenZone_Research_VPP/` | the research pages of the admin window |
+| `OpenZone_Research/` | the mod: configs, items, stations, the terminal, the tree, the service, the models; the research pages of the admin window in VPP (`scripts/5_Mission/VPP`, compiled only with VPP) |
 | `OpenZone_Research_Bridge/` | a stand-only verb for the `dayz` MCP bridge, never published |
 | `source/models/` | the Blender generators of the models; see its README |
 | `ui/` | layout descriptions (`layout_build` writes the mod's `.layout` files from them); `css2layout.json` converts the VPP pages from the mockup's boards (`layout_convert`) |

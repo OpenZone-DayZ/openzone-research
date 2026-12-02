@@ -10,9 +10,10 @@
 // themselves come from OpenZone_Factions through the core's identity contract;
 // without that mod every player is the default owner from the settings.
 //
-// WHAT IT IS NOT. The RESEARCH pane of the VPP tab lives in
-// @OpenZone_Research_VPP, a separate pbo of this repository that requires the
-// OpenZone VPP tab and VPPAdminTools hard.
+// THE VPP PAGES. The research pages of the OpenZone window in VPP Admin Tools
+// live in this pbo (scripts/5_Mission/VPP) and compile only where VPP is
+// loaded (#ifdef AVPPAdminTools); nothing in requiredAddons names VPP (since
+// 2026-12-02; before, the separate pbo @OpenZone_Research_VPP).
 
 class CfgPatches
 {

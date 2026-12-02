@@ -11,10 +11,10 @@ class OZL_Facts : OZ_AdminFactsProvider
         card.Id = "research";
         card.Name = "#STR_OZL_VPP_MOD";
 
-        // Pages in the window come with the VPP glue of this repo; a server
-        // that loads no VPP has the card without them.
+        // The pages in the window compile where VPP is loaded (scripts/5_Mission/VPP);
+        // a server that loads no VPP has the card without them.
         card.Pages = 0;
-#ifdef OpenZone_Research_VPP
+#ifdef AVPPAdminTools
         card.Pages = 1;
 #endif
 
